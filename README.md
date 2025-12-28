@@ -24,8 +24,10 @@ Here are some ideas to get you started:
 - [Otoge Input Viewer](https://github.com/dj-kata/otoge_input_viewer)
 - [INFINITAS_daken_counter](https://github.com/dj-kata/inf_daken_counter_obsw)
 - [sdvx_helper](https://github.com/dj-kata/sdvx_helper)
+- [sdvx_helper portal](https://sh-portal.maya2silence.com)
 - [oraja_helper](https://github.com/dj-kata/oraja_helper)
 - [ytlive_helper](https://github.com/dj-kata/ytlive_helper)
+- [2356clock](https://dj-kata.github.io/obs_misc/2356clock/)
 
 # Stats
 <a href="https://github.com/anuraghazra/github-readme-stats">
