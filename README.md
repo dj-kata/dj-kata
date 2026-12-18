@@ -27,6 +27,7 @@ Here are some ideas to get you started:
 - [sdvx_helper portal](https://sh-portal.maya2silence.com)
 - [oraja_helper](https://github.com/dj-kata/oraja_helper)
 - [siren_helper](https://github.com/dj-kata/siren_helper)
+- [Eartch Photo Manager](https://dj-kata.github.io/obs_misc/earth_photo_manager/)
 - [ytlive_helper](https://github.com/dj-kata/ytlive_helper)
 - [2356clock](https://dj-kata.github.io/obs_misc/2356clock/)
 
